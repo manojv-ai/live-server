@@ -1,0 +1,56 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Nunito", sans-serif;
+  overflow-x: hidden;
+  cursor: none;
+}
+
+.custom-cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  z-index: 9999;
+  font-size: 16px;
+  transition: transform 0.1s ease;
+}
+
+button, a, input, .clickable {
+  cursor: none;
+}
+
+.lohs-app {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.lohs-app.dark-mode {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #FFD642, #FF8B2E, #FF4F81);
+  border-radius: 10px;
+}
+
+.dark-mode ::-webkit-scrollbar-track {
+  background: #2d2d2d;
+}
